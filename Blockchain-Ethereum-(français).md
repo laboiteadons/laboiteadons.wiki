@@ -26,7 +26,7 @@ La confirmation de la distribution de vos dons vers une multitude de destinatair
 Son _universalité_ signifie que la plateforme Ethereum et les contrats déployés sur celle-ci sont accessibles par toute application connectée à Internet, quelque soit l'appareil, le langage de programmation, sans possibilité de censure ou contrôle des communications. À son niveau le plus basique, il suffit d'écrire 10 mots sur un morceau de papier pour disposer d'un portefeuille sur la blockchain Ethereum.
 
 ## Contrat intelligent LaBoîteÀDons
-Le contract vérifie la distribution par rapport à la liste des campagnes nominées par la communauté ([plus de détails dans la section Gouvernance]()).
+Le contract vérifie la distribution par rapport à la liste des campagnes nominées par la communauté ([plus de détails dans la section Gouvernance](./Gouvernance-Organigr.am-(français))).
 Puis, si tout est en ordre, il transfert les parts une par une. Le contrat ne garde aucun solde lui-même.
 En cas d'échec, les fonds sont retournés vers le portefeuille du donateur.
 
