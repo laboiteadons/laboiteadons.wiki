@@ -11,7 +11,7 @@ We then consider that, as long as the file is available on the IPFS Network (as 
 
 The frontend of La Boîte à Dons, which is the website you're currently browsing, is also stored on IPFS, making it faster to retrieve, resilient against censorship, and available as long as at least one node shares it.
 The domain name is pointing to Cloudflare free IPFS gateway, but the exact same website is available by visiting the IPFS hash with any IPFS gateway, even one hosted locally.
-The website is hosted on a [Textile Bucket](Textile Bucket), a service providing automatic IPFS hosting when pushing changes to the code repository, and replicated at least once with [Pinata](https://pinata.cloud/).
+The website is hosted on a [Textile Bucket](https://blog.textile.io/tag/buckets/), a service providing automatic IPFS hosting when pushing changes to the code repository, and replicated at least once with [Pinata](https://pinata.cloud/).
 
 ## Current IPFS Informations
 ```
