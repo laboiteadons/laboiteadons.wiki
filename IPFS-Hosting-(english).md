@@ -15,12 +15,12 @@ The website is hosted on a [Textile Bucket](https://blog.textile.io/tag/buckets/
 
 ## Current IPFS Informations
 ```
-CID v0: QmShbxyf9XNEUAYS582bZ37XZ3mbgrMtynBqMqszvcZwT3
-CID v1: bafybeicaztl23njwxvy3n3kzdkwby4mrsnc4ylqc4gid7k26omllxlr5by
+CID v0: QmdRtc3qB5WbPcqCvaZ598X2thY3MteFPvXS2BcVZgmSFr
+CID v1: bafybeihag3vxeicetgsgrlyqpacvwuvtlqhe4rums7fgcnmxko73qbtcwe
 Gateways:
-https://bafybeicaztl23njwxvy3n3kzdkwby4mrsnc4ylqc4gid7k26omllxlr5by.cf-ipfs.com/
-https://gateway.ipfs.io/ipfs/QmShbxyf9XNEUAYS582bZ37XZ3mbgrMtynBqMqszvcZwT3
-https://gateway.pinata.cloud/ipfs/QmShbxyf9XNEUAYS582bZ37XZ3mbgrMtynBqMqszvcZwT3
+https://bafybeihag3vxeicetgsgrlyqpacvwuvtlqhe4rums7fgcnmxko73qbtcwe.cf-ipfs.com/
+https://gateway.ipfs.io/ipfs/QmdRtc3qB5WbPcqCvaZ598X2thY3MteFPvXS2BcVZgmSFr
+https://gateway.pinata.cloud/ipfs/QmdRtc3qB5WbPcqCvaZ598X2thY3MteFPvXS2BcVZgmSFr
 ```
 
 ## (Coming soon) Backing up La Boîte à Dons
