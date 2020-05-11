@@ -1,0 +1,1 @@
+Current project icon on Github is by [https://thenounproject.com/delwar](Delwar Hossain), BD, under Creative Commons License.
